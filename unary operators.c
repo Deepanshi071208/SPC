@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main()
+{
+   //unary operators
+   
+    //int a=10;
+    //printf("%d\n" , a);
+    //printf("%d\n" , a++);
+    //printf("%d\n" , a);
+
+    int a=10;
+     printf("%d\n" , ++a);
+     printf("%d\n" , --a);
+     printf("%d\n" , a--);
+     printf("%d\n" , a++);
+     printf("%d\n" , --a);
+    
+}
